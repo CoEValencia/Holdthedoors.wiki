@@ -1,0 +1,18 @@
+Welcome to the Holdthedoors wiki!
+
+Not all the heroes wear capes some just HOLD THE DOOR.
+
+Nomenclaturas que vamos a usar en la parte de vista (ExtJS 6)
+
+* Nombres de ficheros (camelCase)
+** CrearStream.js --> Vista (Componente) 
+** CreatStreamController.js --> ViewController
+** CreatStreamModel.js --> ViewModel
+
+* Alias de las vistas (siempre en minúscula todo)
+** widget.crearstream --> Vista (Componente) 
+** controller.crearstream --> ViewController
+** viewmodel.crearstream --> ViewModel
+
+KEEP CALM AND HOLD THE DOOR!
+
